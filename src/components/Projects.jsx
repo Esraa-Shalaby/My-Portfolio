@@ -15,7 +15,7 @@ const Projects = () => {
       image:img1,
       technologies: ["Html", "Css", "JavaScript","Figma"],
       github: "https://github.com/Esraa-Shalaby/Caviler.git",
-      live: "caviler-g2y8shb4q-esraashalaby686-9372s-projects.vercel.app",
+      live: "https://caviler.vercel.app/",
       underProcessing: false,
       isNew: false,
     },
