@@ -15,10 +15,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        'service_tycf2or',
-        'template_5z2x5wy',
+        'service_m6lehvj',
+        'template_nmgu9o7',
         formRef.current,
-        '1gTEJC9nMAB86yD7t'
+        'NE7GSmgEtnB7KFNjG'
       )
       .then(
         (result) => {
@@ -39,7 +39,7 @@ const Contact = () => {
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header matching reference design */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-3 block">
+          <span className="text-xs font-bold uppercase tracking-widest text-teal-400 mb-3 block">
             GET IN TOUCH
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold font-display tracking-tight text-white mb-4">
@@ -61,7 +61,7 @@ const Contact = () => {
           >
             {/* Email Card */}
             <a
-              href="mailto:esraashalaby686@gmail.com@gmail.com"
+              href="mailto:esraashalaby686@gmail.com"
               className="bg-zinc-900/70 border border-zinc-800/80 rounded-2xl p-6 hover:border-zinc-700 transition-all duration-300 flex items-center gap-4 group"
             >
               <div className="w-12 h-12 rounded-xl bg-zinc-800 border border-zinc-700/60 flex items-center justify-center text-white text-xl group-hover:scale-105 transition-transform">
@@ -162,7 +162,7 @@ const Contact = () => {
 
               <button
                 type="submit"
-                className="w-full bg-white text-black font-bold text-sm uppercase tracking-wider py-4 rounded-2xl hover:bg-zinc-200 transition-all duration-300 shadow-xl disabled:opacity-50 cursor-pointer"
+                className="w-full bg-teal-400 text-black font-bold text-sm uppercase tracking-wider py-4 rounded-2xl hover:bg-zinc-200 transition-all duration-300 shadow-xl disabled:opacity-50 cursor-pointer"
                 disabled={isSubmitting}
               >
                 {isSubmitting ? 'Sending Message...' : 'Send Message'}

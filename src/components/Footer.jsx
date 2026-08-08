@@ -8,13 +8,13 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           {/* Copyright */}
           <div className="text-zinc-500 text-xs sm:text-sm text-center md:text-left">
-            © 2025 <span className="text-zinc-300 font-medium">Osama Ahmed</span>. All rights reserved. Built with React & Tailwind.
+            © 2025 <span className="text-zinc-300 font-medium">Esraa Shalaby</span>. All rights reserved. Built with React & Tailwind.
           </div>
 
           {/* Social Links */}
           <div className="flex items-center space-x-5">
             <a
-              href="https://github.com/OSAMA-2003"
+              href="https://github.com/Esraa-Shalaby"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 bg-zinc-900 border border-zinc-800 rounded-full text-zinc-400 hover:text-white hover:border-zinc-700 transition-all"
@@ -23,7 +23,7 @@ const Footer = () => {
               <FaGithub className="text-lg" />
             </a>
             <a
-              href="https://www.linkedin.com/in/osama-ahmed-250648245?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BF%2FV6E6JtQMeTmVtsXb2pKA%3D%3D"
+              href="https://www.linkedin.com/in/esraa-mohamed-shalaby"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 bg-zinc-900 border border-zinc-800 rounded-full text-zinc-400 hover:text-blue-400 hover:border-zinc-700 transition-all"
@@ -31,17 +31,9 @@ const Footer = () => {
             >
               <FaLinkedin className="text-lg" />
             </a>
+           
             <a
-              href="https://twitter.com/osama_ahmd_"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 bg-zinc-900 border border-zinc-800 rounded-full text-zinc-400 hover:text-sky-400 hover:border-zinc-700 transition-all"
-              aria-label="Twitter"
-            >
-              <FaTwitter className="text-lg" />
-            </a>
-            <a
-              href="https://wa.me/201029317818"
+              href="https://wa.me/201559008261"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2.5 bg-zinc-900 border border-zinc-800 rounded-full text-zinc-400 hover:text-emerald-400 hover:border-zinc-700 transition-all"
