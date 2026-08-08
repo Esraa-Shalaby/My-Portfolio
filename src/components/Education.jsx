@@ -37,17 +37,17 @@ const Education = () => {
               </div>
 
               <h3 className="text-3xl font-extrabold font-display text-white mb-2">
-                Faculty of Computer Science and Information Technology,
-                Computer Science Department
+                Faculty of Computer Science and Information , Menoufia Univercity
+                 
               </h3>
 
               <p className="text-zinc-400 text-sm font-semibold mb-6">
-                Bachelor's Degree in Computer Science & Artificial Intelligence
+                Computer Science Department
               </p>
 
               <p className="text-zinc-300 text-base leading-relaxed text-justify mb-4">
                 Currently pursuing my Bachelor's Degree in Computer Science and
-                Artificial Intelligence. Throughout my academic journey, I have
+                information technology. Throughout my academic journey, I have
                 built a strong foundation in programming, data structures, problem
                 solving, software engineering, web development, and artificial
                 intelligence.

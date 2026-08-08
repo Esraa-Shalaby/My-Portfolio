@@ -46,19 +46,19 @@ const AnimatedCounter = ({ value, duration = 2 }) => {
 const Achievements = () => {
   const stats = [
     {
-      metric: "20+",
+      metric: "10+",
       label: "Projects Completed",
     },
     {
-      metric: "5+",
+      metric: "4+",
       label: "Certificates Earned",
     },
     {
-      metric: "99%",
+      metric: "97%",
       label: "Satisfaction Rate",
     },
     {
-      metric: "3+",
+      metric: "1+",
       label: "Years Experience",
     },
   ];
