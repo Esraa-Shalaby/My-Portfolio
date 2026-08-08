@@ -58,7 +58,7 @@ const Achievements = () => {
       label: "Satisfaction Rate",
     },
     {
-      metric: "1+",
+      metric: "2+",
       label: "Years Experience",
     },
   ];

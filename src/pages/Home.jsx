@@ -6,8 +6,6 @@ import Projects from '../components/Projects';
 import Contact from '../components/Contact';
 import About from '../components/About';
 import Education from '../components/Education';
- 
- 
 import Achievements from '../components/Achievements';
 
 function Home() {
@@ -15,12 +13,11 @@ function Home() {
     <>
       <Navbar />
       <Hero />
-      <Skills />
       <Education />
+      <Skills />
       <About />
       <Projects />
       <Achievements />
-      
       <Contact />
     </>
   );

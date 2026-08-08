@@ -50,7 +50,7 @@ const Navbar = () => {
         </Link>
 
         {/* Desktop Navigation Links */}
-        <div className="hidden md:flex items-center space-x-1 bg-zinc-900/60 border border-zinc-800/80 backdrop-blur-md text-white rounded-full px-5 py-1.5 shadow-inner">
+        <div className="hidden md:flex items-center space-x-1   border-zinc-800/80 backdrop-blur-md text-white rounded-full px-5 py-1.5 shadow-inner">
           {navItems.map((item) => (
             <Link
               key={item.name}
@@ -67,7 +67,7 @@ const Navbar = () => {
         </div>
 
         {/* Contact CTA Button (Desktop) */}
-        <div className="hidden md:block">
+        {/* <div className="hidden md:block">
           <Link
             to="contact"
             smooth={true}
@@ -76,7 +76,7 @@ const Navbar = () => {
           >
             Contact Me
           </Link>
-        </div>
+        </div> */}
 
         {/* Mobile Menu Toggle Button */}
         <div className="md:hidden">
@@ -100,7 +100,7 @@ const Navbar = () => {
             transition={{ duration: 0.3 }}
             className="md:hidden bg-zinc-950/95 border-b border-zinc-800 backdrop-blur-2xl overflow-hidden"
           >
-            <div className="flex flex-col items-center py-6 space-y-4 px-6">
+            <div className="flex flex-col   py-6 space-y-4 px-6">
               {navItems.map((item) => (
                 <Link
                   key={item.name}
@@ -113,7 +113,7 @@ const Navbar = () => {
                   {item.name}
                 </Link>
               ))}
-              <Link
+              {/* <Link
                 to="contact"
                 smooth={true}
                 duration={500}
@@ -121,7 +121,7 @@ const Navbar = () => {
                 onClick={() => setIsOpen(false)}
               >
                 Contact Me
-              </Link>
+              </Link> */}
             </div>
           </motion.div>
         )}

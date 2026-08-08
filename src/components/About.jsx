@@ -39,7 +39,8 @@ const About = () => {
             Building digital products that grow your business
           </h2>
           <p className="text-zinc-400 text-base sm:text-lg leading-relaxed">
-            From modern responsive websites to complex web applications, I deliver scalable, user-friendly digital solutions.
+
+            From responsive websites to full-stack applications, I build fast, user-friendly digital solutions with attention to detail.
           </p>
         </div>
 
