@@ -1,21 +1,65 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
- 
-import img26 from "../../public/Esraa.png";
+import img1 from "../assets/Screenshot 2026-08-08 141928.png";
+import img2 from "../assets/Screenshot 2026-08-08 142504.png";
+import img3 from "../assets/Screenshot 2026-08-08 142827.png";
+import img4 from "../assets/Screenshot 2026-08-08 143442.png";
+import img5 from "../assets/Screenshot 2026-08-08 143914.png";
 
 const Projects = () => {
   const projects = [
     {
-      title: "Sara Portfolio",
-      description: "Modern personal portfolio website for a graphic designer, showcasing her creative work, services, and visual identity through an interactive and responsive experience.",
-      image: img26,
-      technologies: ["Next", "Tailwind", "Framer"],
-      github: "https://sara-designer.vercel.app",
-      live: "https://sara-designer.vercel.app",
+      title: "Caviler — Game Studio Landing Page",
+      description: "A modern, animated landing page for a fictional game studio, built with HTML, CSS, and vanilla JavaScript.",
+      image:img1,
+      technologies: ["Html", "Css", "JavaScript","Figma"],
+      github: "https://github.com/Esraa-Shalaby/Caviler.git",
+      live: "caviler-g2y8shb4q-esraashalaby686-9372s-projects.vercel.app",
       underProcessing: false,
-      isNew: true,}
-     
+      isNew: false,
+    },
+    
+    {
+      title: "Analog Clock",
+      description: "A real-time analog clock built with HTML, CSS, and vanilla JavaScript — hour, minute, and second hands move smoothly based on the user's actual system time.",
+      image:img2,
+      technologies: ["HTML", "CSS", "JavaScript"],
+      github: "https://github.com/Esraa-Shalaby/analog-clock.git",
+      live: "https://analog-clock-neon-mu.vercel.app/",
+      underProcessing: false,
+      isNew: false,
+    },
+    {
+      title: " Homi",
+      description: "Homi is a comprehensive web application featuring robust authentication, product/plan management, e-commerce functionalities, and a fully-featured Admin panel.",
+      image:img3,
+      technologies: ["Vite", "Tailwind", "Gsap", "SUPABASE", "POSTGRESQL"],
+      github: "https://github.com/Esraa-Shalaby/Homi",
+      live: "https://hommi-app.vercel.app/",
+      underProcessing: false,
+      isNew: false,
+    },
+    {
+      title: "Blood Bank System",
+      description: "A web-based system to manage blood donations, search for blood types, and track blood stock availability.",
+      image: img4 ,
+      technologies: ["HTML", "CSS", "JavaScript"],
+      github: "https://github.com/Esraa-Shalaby/Blood-Bank-System",
+      live: "https://blood-bank-system-lilac.vercel.app/",
+      underProcessing: false,
+      isNew: false,
+    },
+    {
+      title: "My-Portfolio",
+      description: " A personal portfolio website built with React and Tailwind CSS, showcasing my projects, skills, and journey as a frontend developer through a clean, responsive, one-page design.",
+      image:img5,
+      technologies: ["React", "Tailwind", "Framer Motion"],
+      github: "https://github.com/Esraa-Shalaby/My-Portfolio",
+      live: "https://my-portfolio-seven-tau-kj8yrqeksk.vercel.app/",
+      underProcessing: false,
+      isNew: false,
+    }
   ];
 
   const [visibleProjects, setVisibleProjects] = useState(6);
