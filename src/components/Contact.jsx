@@ -35,6 +35,22 @@ const Contact = () => {
   };
 
   return (
+    <> 
+      {/* Floating WhatsApp Button */}
+<a
+      href="https://wa.me/201559008261"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="fixed right-6 bottom-6 z-50 w-16 h-16 flex items-center justify-center"
+
+       >
+      <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span>
+
+      {/* Solid circle button */}
+      <span className="relative inline-flex items-center justify-center w-14 h-14 rounded-full bg-emerald-500 shadow-xl text-white text-2xl">
+        <FaWhatsapp />
+      </span>
+    </a >
     <section id="contact" className=" py-10 bg-black text-white  relative">
       <div className="max-w-6xl mx-auto px-6">
         {/* Section Header matching reference design */}
@@ -43,7 +59,7 @@ const Contact = () => {
             GET IN TOUCH
           </span>
           <h2 className="text-3xl sm:text-5xl font-extrabold font-display tracking-tight text-white mb-4">
-            Shoot me a DM, let's discuss your next project
+            Contact Me To Make ArealWorld Websites That reflects your business
           </h2>
           <p className="text-zinc-400 text-base sm:text-lg">
             Have a project in mind, need a custom web application, or want to hire me? Get in touch today.
@@ -51,7 +67,7 @@ const Contact = () => {
         </div>
 
         {/* Contact Container Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <div className=" flex justify-center gap-10">
           {/* Left Column: Direct Contact Info Cards (Matching reference picture layout) */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -60,7 +76,7 @@ const Contact = () => {
             className="lg:col-span-5 flex flex-col gap-4"
           >
             {/* Email Card */}
-            <a
+            {/* <a
               href="mailto:esraashalaby686@gmail.com"
               className="bg-zinc-900/70 border border-zinc-800/80 rounded-2xl p-6 hover:border-zinc-700 transition-all duration-300 flex items-center gap-4 group"
             >
@@ -70,13 +86,13 @@ const Contact = () => {
               <div className="overflow-hidden">
                 <span className="text-xs font-semibold uppercase tracking-wider text-zinc-500 block">Email Me</span>
                 <span className="text-sm font-semibold text-white group-hover:text-zinc-300 transition-colors truncate block">
-                   esraashalaby686@gmail.com
+                  esraashalaby686@gmail.com
                 </span>
               </div>
-            </a>
+            </a> */}
 
             {/* Phone Card */}
-            <a
+            {/* <a
               href="tel:+201559008261"
               className="bg-zinc-900/70 border border-zinc-800/80 rounded-2xl p-6 hover:border-zinc-700 transition-all duration-300 flex items-center gap-4 group"
             >
@@ -89,10 +105,10 @@ const Contact = () => {
                   +20 1559008261
                 </span>
               </div>
-            </a>
+            </a> */}
 
             {/* Location Card */}
-            <div className="bg-zinc-900/70 border border-zinc-800/80 rounded-2xl p-6 flex items-center gap-4">
+            {/* <div className="bg-zinc-900/70 border border-zinc-800/80 rounded-2xl p-6 flex items-center gap-4">
               <div className="w-12 h-12 rounded-xl bg-zinc-800 border border-zinc-700/60 flex items-center justify-center text-white text-xl">
                 <FaMapMarkerAlt />
               </div>
@@ -102,10 +118,10 @@ const Contact = () => {
                   Tanta ,Gaharbia, Egypt
                 </span>
               </div>
-            </div>
+            </div> */}
 
             {/* Prominent WhatsApp Card Button matching reference picture */}
-            <a
+            {/* <a
               href="https://wa.me/201559008261"
               target="_blank"
               rel="noopener noreferrer"
@@ -113,20 +129,19 @@ const Contact = () => {
             >
               <span className="text-zinc-200 group-hover:text-white font-display text-base">Contact on WhatsApp</span>
               <FaWhatsapp className="text-2xl text-emerald-400 group-hover:scale-110 transition-transform" />
-            </a>
+            </a> */}
           </motion.div>
-
           {/* Right Column: Contact Form */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
-            className="lg:col-span-7"
+            className="w-full max-w-2xl"
           >
             <form
               onSubmit={handleSubmit}
               ref={formRef}
-              className="bg-zinc-900/60 border border-zinc-800/80 rounded-3xl p-8 sm:p-10 space-y-5 shadow-2xl backdrop-blur-md"
+              className="bg-zinc-900/60 border  border-teal-400 rounded-3xl p-8 sm:p-10 space-y-5 shadow-2xl backdrop-blur-md"
             >
               <h3 className="text-xl font-bold font-display text-white mb-2">Send Me A Message</h3>
 
@@ -135,7 +150,7 @@ const Contact = () => {
                   type="text"
                   name="name"
                   placeholder="Your Name"
-                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-zinc-500 transition-colors text-sm"
+                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-teal-400 transition-colors text-sm"
                   required
                 />
               </div>
@@ -145,7 +160,7 @@ const Contact = () => {
                   type="email"
                   name="email"
                   placeholder="Your Email"
-                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-zinc-500 transition-colors text-sm"
+                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-teal-400 transition-colors text-sm"
                   required
                 />
               </div>
@@ -155,7 +170,7 @@ const Contact = () => {
                   name="message"
                   placeholder="Your Message"
                   rows="5"
-                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-zinc-500 transition-colors text-sm resize-none"
+                  className="w-full px-5 py-3.5 bg-zinc-950 border border-zinc-800 text-white rounded-2xl placeholder-zinc-500 focus:outline-none focus:border-teal-400 transition-colors text-sm resize-none"
                   required
                 ></textarea>
               </div>
@@ -180,9 +195,13 @@ const Contact = () => {
               )}
             </form>
           </motion.div>
+
+         
+
         </div>
       </div>
     </section>
+    </>
   );
 };
 

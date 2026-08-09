@@ -143,7 +143,7 @@ A showcase of real projects — from Homi, a construction cost calculator, to e-
                     {project.technologies.map((tech, techIndex) => (
                       <span
                         key={techIndex}
-                        className="bg-[#181524] text-[#a78bfa] border border-[#2e264a] text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full"
+                        className="bg-[#78e2d491] text-[#8bfaf3] border border-[#264a3e] text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full"
                       >
                         {tech}
                       </span>
@@ -161,7 +161,7 @@ A showcase of real projects — from Homi, a construction cost calculator, to e-
                     rel="noopener noreferrer"
                     className="text-[11px] font-extrabold uppercase tracking-widest text-zinc-400 hover:text-white transition-colors"
                   >
-                    VISIT LIVE SITE
+                    Live Demo
                   </a>
 
                   <div className="flex items-center gap-3">
@@ -171,7 +171,7 @@ A showcase of real projects — from Homi, a construction cost calculator, to e-
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-zinc-400 hover:text-white transition-colors"
-                      title="Visit Live Site"
+                      title="Live Demo"
                     >
                       <FaExternalLinkAlt className="text-sm" />
                     </a>
