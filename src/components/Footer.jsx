@@ -1,18 +1,16 @@
-import { FaGithub, FaLinkedin, FaTwitter, FaWhatsapp, FaArrowUp } from 'react-icons/fa';
-import { Link } from 'react-scroll';
-
+ 
 const Footer = () => {
   return (
-    <footer className="bg-black border-t border-zinc-900 py-10 text-white">
+    <footer className="bg-black border-t border-teal-400 py-10 text-white">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="flex flex-col md:flex-row justify-center  gap-6">
           {/* Copyright */}
-          <div className="text-zinc-500 text-xs sm:text-sm text-center md:text-left">
-            © 2025 <span className="text-zinc-300 font-medium">Esraa Shalaby</span>. All rights reserved. Built with React & Tailwind.
+          <div className="text-zinc-500 text-xs sm:text-sm text-center  md:text-left">
+            © 2026 <span className="text-zinc-300 font-medium">Esraa Shalaby</span>. All rights reserved. Built with React & Tailwind.
           </div>
 
           {/* Social Links */}
-          <div className="flex items-center space-x-5">
+          {/* <div className="flex items-center space-x-5">
             <a
               href="https://github.com/Esraa-Shalaby"
               target="_blank"
@@ -41,10 +39,10 @@ const Footer = () => {
             >
               <FaWhatsapp className="text-lg" />
             </a>
-          </div>
+          </div> */}
 
           {/* Back To Top Button */}
-          <div>
+          {/* <div>
             <Link
               to="home"
               smooth={true}
@@ -53,7 +51,7 @@ const Footer = () => {
             >
               Top <FaArrowUp className="text-xs" />
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </footer>
