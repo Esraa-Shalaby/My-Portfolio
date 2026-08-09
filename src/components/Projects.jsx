@@ -12,18 +12,17 @@ const Projects = () => {
     {
       title: "Caviler — Game Studio Landing Page",
       description: "A modern, animated landing page for a fictional game studio, built with HTML, CSS, and vanilla JavaScript.",
-      image:img1,
-      technologies: ["Html", "Css", "JavaScript","Figma"],
+      image: img1,
+      technologies: ["Html", "Css", "JavaScript", "Figma"],
       github: "https://github.com/Esraa-Shalaby/Caviler.git",
       live: "https://caviler.vercel.app/",
       underProcessing: false,
       isNew: false,
     },
-    
     {
       title: "Analog Clock",
       description: "A real-time analog clock built with HTML, CSS, and vanilla JavaScript — hour, minute, and second hands move smoothly based on the user's actual system time.",
-      image:img2,
+      image: img2,
       technologies: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/Esraa-Shalaby/analog-clock.git",
       live: "https://analog-clock-neon-mu.vercel.app/",
@@ -33,7 +32,7 @@ const Projects = () => {
     {
       title: " Homi",
       description: "Homi is a comprehensive web application featuring robust authentication, product/plan management, e-commerce functionalities, and a fully-featured Admin panel.",
-      image:img3,
+      image: img3,
       technologies: ["Vite", "Tailwind", "Gsap", "SUPABASE", "POSTGRESQL"],
       github: "https://github.com/Esraa-Shalaby/Homi",
       live: "https://hommi-app.vercel.app/",
@@ -43,7 +42,7 @@ const Projects = () => {
     {
       title: "Blood Bank System",
       description: "A web-based system to manage blood donations, search for blood types, and track blood stock availability.",
-      image: img4 ,
+      image: img4,
       technologies: ["HTML", "CSS", "JavaScript"],
       github: "https://github.com/Esraa-Shalaby/Blood-Bank-System",
       live: "https://blood-bank-system-lilac.vercel.app/",
@@ -53,13 +52,13 @@ const Projects = () => {
     {
       title: "My-Portfolio",
       description: " A personal portfolio website built with React and Tailwind CSS, showcasing my projects, skills, and journey as a frontend developer through a clean, responsive, one-page design.",
-      image:img5,
+      image: img5,
       technologies: ["React", "Tailwind", "Framer Motion"],
       github: "https://github.com/Esraa-Shalaby/My-Portfolio",
       live: "https://my-portfolio-seven-tau-kj8yrqeksk.vercel.app/",
       underProcessing: false,
       isNew: false,
-    }
+    },
   ];
 
   const [visibleProjects, setVisibleProjects] = useState(6);
@@ -80,7 +79,8 @@ const Projects = () => {
             Some of the projects I've worked on
           </h2>
           <p className="text-zinc-400 text-base sm:text-lg">
-A showcase of real projects — from Homi, a construction cost calculator, to e-commerce platforms, a blood bank management system, and interactive tools for students.          </p>
+            A showcase of real projects — from Homi, a construction cost calculator, to e-commerce platforms, a blood bank management system, and interactive tools for students.
+          </p>
         </div>
 
         {/* 3-Column Projects Grid matching reference card design */}
@@ -165,7 +165,20 @@ A showcase of real projects — from Homi, a construction cost calculator, to e-
                   </a>
 
                   <div className="flex items-center gap-3">
+                    {/* GitHub Link */}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-zinc-400 hover:text-white transition-colors"
+                        title="View on GitHub"
+                      >
+                        <FaGithub className="text-base" />
+                      </a>
+                    )}
 
+                    {/* Live Demo Link */}
                     <a
                       href={project.live}
                       target="_blank"
@@ -183,7 +196,6 @@ A showcase of real projects — from Homi, a construction cost calculator, to e-
         </div>
 
         {/* Load More Button */}
-        
       </div>
     </section>
   );

@@ -1,23 +1,22 @@
 /* eslint-disable react/no-unescaped-entities */
 import { motion } from 'framer-motion';
-import { FaFacebook, FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
+import {   FaGithub, FaLinkedin, FaWhatsapp } from 'react-icons/fa';
 import { Link } from 'react-scroll';
- 
+
+import Img1 from "../assets/Khamsat.png";
+import Img2 from "../assets/Nafezly.jpg";
+import Img3 from "../assets/Mostaqel.jpg";
 
 const Hero = () => {
   return (
     <section id="home" className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden bg-black text-white">
       {/* DarkVeil Canvas Background */}
-       
-      {/* Background radial glow overlay */}
-       
 
+      {/* Background radial glow overlay */}
       <div className="container mx-auto px-16  ">
         <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-20">
 
           {/* Left Side - Image */}
-         
-
           {/* Right Side - Content */}
           <div className="flex-1 text-center lg:text-left">
 
@@ -28,7 +27,7 @@ const Hero = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
               className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold font-display tracking-tight leading-[1.1] mb-6 text-zinc-100"
             >
-               Building Real-World     <br />
+          Building Real-World<br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-200 to-teal-400">
                 Website Solutions
               </span>
@@ -105,6 +104,36 @@ const Hero = () => {
               >
                 <FaWhatsapp className="text-xl" />
               </a>
+              <a
+                href="https://khamsat.com/user/esraashalaby_1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 flex items-center justify-center overflow-hidden bg-zinc-900/80 border border-teal-400 rounded-full hover:border-teal-600 hover:scale-110 transition-all"
+              
+              >
+                 <img src={Img1} alt="خمسات" />
+              </a>
+             
+              <a
+                href="https://nafezly.com/u/esraashalaby/portfolio"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-11 h-11 flex items-center justify-center overflow-hidden bg-zinc-900/80 border border-teal-400 rounded-full hover:border-teal-600 hover:scale-110 transition-all"
+              
+              >
+                 <img src={Img2} alt="نفذلي" />
+              </a>
+             
+              <a
+                href="https://mostaql.com/u/EsraaShalaby_1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className= "w-11 h-11 flex items-center justify-center overflow-hidden bg-zinc-900/80 border border-teal-400 rounded-full hover:border-teal-600 hover:scale-110 transition-all"
+              >
+                 <img className="w-full h-full object-contain" src={Img3} alt="خمسات" />
+              </a>
+             
+            
             </motion.div>
 
           </div>

@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-scroll';
 import { motion, AnimatePresence } from 'framer-motion';
-import { HiMenuAlt3, HiX } from 'react-icons/hi';
-
+import { FaAlignRight } from "react-icons/fa";
+import { HiX } from "react-icons/hi";
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -85,7 +85,7 @@ const Navbar = () => {
             className="p-2 text-zinc-300 hover:text-white focus:outline-none  "
             aria-label="Toggle Navigation Menu"
           >
-            {isOpen ? <HiX className="text-2xl" /> : <HiMenuAlt3 className="text-2xl" />}
+            {isOpen ? <HiX className="text-2xl" /> : <FaAlignRight  className="text-2xl" />}
           </button>
         </div>
       </div>
