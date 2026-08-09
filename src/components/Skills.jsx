@@ -6,7 +6,7 @@ import {
 
 import {
   SiTailwindcss, SiBootstrap, SiFramer,
-  SiNextdotjs, SiTypescript, SiMongodb, SiPostman
+  SiNextdotjs,  
 } from 'react-icons/si';
 
 const Skills = () => {
@@ -14,20 +14,19 @@ const Skills = () => {
     { icon: <FaHtml5 />, name: 'HTML5', color: 'text-orange-500' },
     { icon: <FaCss3Alt />, name: 'CSS3', color: 'text-blue-500' },
     { icon: <FaJs />, name: 'JavaScript', color: 'text-yellow-400' },
-    { icon: <SiTypescript />, name: 'TypeScript', color: 'text-blue-400' },
+    
     { icon: <SiTailwindcss />, name: 'Tailwind CSS', color: 'text-cyan-400' },
     { icon: <SiBootstrap />, name: 'Bootstrap', color: 'text-purple-400' },
     { icon: <FaReact />, name: 'React.js', color: 'text-cyan-300' },
     { icon: <SiNextdotjs />, name: 'Next.js', color: 'text-white' },
-    { icon: <FaAngular />, name: 'Angular', color: 'text-red-500' },
+     
     { icon: <FaGitAlt />, name: 'Git', color: 'text-orange-600' },
     { icon: <FaGithub />, name: 'GitHub', color: 'text-zinc-300' },
     { icon: <SiFramer />, name: 'Framer Motion', color: 'text-pink-400' },
     { icon: <FaNpm />, name: 'NPM', color: 'text-red-500' },
     { icon: <FaPython />, name: 'Python', color: 'text-yellow-500' },
     { icon: <FaNodeJs />, name: 'Node.js', color: 'text-emerald-400' },
-    { icon: <SiMongodb />, name: 'MongoDB', color: 'text-emerald-500' },
-    { icon: <SiPostman />, name: 'Postman', color: 'text-orange-400' },
+    
   ];
 
   const duplicatedSkills = [...skills, ...skills];
