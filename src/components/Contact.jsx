@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaWhatsapp } from 'react-icons/fa';
+import { FaEnvelope, FaPhone, FaMapMarkerAlt, FaWhatsapp, FaGithub } from 'react-icons/fa';
 import emailjs from 'emailjs-com';
 import { useState, useRef } from 'react';
 
@@ -38,17 +38,17 @@ const Contact = () => {
     <> 
       {/* Floating WhatsApp Button */}
 <a
-      href="https://wa.me/201559008261"
+        href="https://github.com/Esraa-Shalaby"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed right-6 bottom-6 z-50 w-16 h-16 flex items-center justify-center"
 
        >
-      <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75 animate-ping"></span>
+      <span className="absolute inline-flex h-full w-full rounded-full  bg-slate-800 opacity-75 animate-ping"></span>
 
       {/* Solid circle button */}
-      <span className="relative inline-flex items-center justify-center w-14 h-14 rounded-full bg-emerald-500 shadow-xl text-white text-2xl">
-        <FaWhatsapp />
+        <span className="relative inline-flex items-center justify-center w-14 h-14 rounded-full  bg-slate-800 shadow-xl text-white text-2xl">
+        <FaGithub />
       </span>
     </a >
     <section id="contact" className=" py-10 bg-black text-white  relative">

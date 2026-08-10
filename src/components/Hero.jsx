@@ -76,17 +76,8 @@ const Hero = () => {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="flex justify-center lg:justify-start items-center gap-6 text-zinc-400"
+              className="flex justify-center flex-wrap lg:justify-start items-center gap-6 text-zinc-400"
             >
-              <a
-                href="https://github.com/Esraa-Shalaby"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-3 bg-zinc-900/80 border border-teal-400 rounded-full hover:text-white hover:border-teal-600 hover:scale-110 transition-all"
-              >
-                <FaGithub className="text-xl" />
-              </a>
-
               <a
                 href="https://www.linkedin.com/in/esraa-mohamed-shalaby"
                 target="_blank"
@@ -96,6 +87,16 @@ const Hero = () => {
                 <FaLinkedin className="text-xl" />
               </a>
 
+              <a
+                href="https://github.com/Esraa-Shalaby"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 bg-zinc-900/80 border border-teal-400 rounded-full hover:text-white hover:border-teal-600 hover:scale-110 transition-all"
+              >
+                <FaGithub className="text-xl" />
+              </a>
+
+          
               <a
                 href="https://wa.me/201559008261"
                 target="_blank"
