@@ -53,7 +53,7 @@ const Hero = () => {
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10"
             >
               <a
-                href="https://drive.google.com/file/d/1ALe1luo0D-l_P6tzIDkY7pMjAsMjOH8U/view?usp=drive_link"
+                href="https://drive.google.com/file/d/15W-SmwUuim1k7bp8Bwtz3kl-GX0OYmxP/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white text-black font-semibold text-sm px-8 py-3.5 rounded-full hover:bg-teal-400 transition-all duration-300 hover:scale-105"
